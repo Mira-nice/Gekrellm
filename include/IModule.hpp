@@ -13,9 +13,9 @@ namespace Krell {
         public:
             IModule() {};
             virtual ~IModule() {}
-            
             virtual void update() = 0;
             virtual std::string getName() const = 0;
             virtual std::string getData() const = 0;
+            virtual float getRatio() const { return -1.f; }
     };
 }

@@ -14,9 +14,21 @@ namespace Krell {
     public:
         NCursesDisplay();
         ~NCursesDisplay();
-        
-        void init() override;
-        void handleEvents() override;
+
         void render(const std::vector<IModule*>& modules) override;
+
+    private:
+        WINDOW* _header;
+        WINDOW* _cpu;
+        WINDOW* _ram;
+        WINDOW* _info;
+        WINDOW* _footer;
+
+        void handleEvents() override;
+        void drawHeader();
+        void drawCPU(IModule* cpu);
+        void drawRAM(IModule* ram);
+        void drawInfo(IModule* host, IModule* date);
+        void drawFooter();
     };
 }

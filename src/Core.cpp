@@ -33,12 +33,12 @@ void Core::setDisplay(IDisplay* display)
 
 void Core::run()
 {
-    _display->init();
-
     while(true) {
-        _display->handleEvents();
+        
+        //_display->handleEvents();
         for (IModule* m: _modules)
             m->update();
+            //m->render(_modules)
         _display->render(_modules);
         usleep(500);
     }

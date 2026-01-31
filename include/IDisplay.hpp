@@ -13,8 +13,7 @@ namespace Krell {
     class IDisplay {
         public:
             virtual ~IDisplay() {}
-            
-            virtual void init() = 0;
+
             virtual void handleEvents() = 0;
             virtual void render(const std::vector<IModule*>& module) = 0;
     };

@@ -11,6 +11,20 @@
 #include "../include/HostUserModule.hpp"
 #include "../include/OsModule.hpp"
 
+// int main()
+// {
+//     Krell::Core core;
+
+//     core.addModule(new HostUserModule());
+//     core.addModule(new OsModule());
+//     core.addModule(new DateTimeModule());
+
+//     core.setDisplay(new Krell::NCursesDisplay());
+//     core.run();
+
+//     return 0;
+// }
+
 int main()
 {
     Krell::Core core;
